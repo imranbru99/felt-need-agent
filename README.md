@@ -7,6 +7,19 @@ Felt Need is a two-column desk. The left column is rose and is labeled **I felt*
 
 The desk does not diagnose a relationship and does not suggest what someone should say. The office flag is `bothEnabled`. When it is off, the job skips and leaves the stored sentence unchanged.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Two fields.** Every note stores I felt and I need. Those are the only content fields.
+- **Trim rule.** BOTH_LINES treats a line as filled only when text remains after trimming.
+- **bothEnabled.** The office flag. Off means the job skips and leaves the stored sentence alone.
+- **CSV.** Download your notes, or every note if your role may export the desk.
+- **Roles.** ADMIN, STAFF, and USER. Staff cannot edit roles or delete users.
+- **Journal.** A real public journal with drafts in the office and published posts on the site.
+- **Notices.** An in-app notice when a note changes to both lines filled. No mail is sent.
+- **Theme.** Day paper and Night slate, stored in the browser, with the two columns intact.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Roles are ADMIN, STAFF, and USER. Staff cannot edit roles or delete users. Those limits are enforced in the server actions.
